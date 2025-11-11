@@ -1,1 +1,1 @@
-print("This line is from the conflict-demo branch.")
+print("This line is from the main branch.")
